@@ -1,2 +1,2 @@
 # coding-samurai-employee-task
-business anlaytsics of employee categpories using poer bi for data analysis
+business anlaytsics of employee categpories using power bi for data analysis
